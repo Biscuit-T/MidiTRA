@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="MiditrackArange 圖示">
+
 # MiditrackArange（MidiTRA）
 
 繁體中文 | [English](README_en.md)
@@ -5,6 +7,10 @@
 把 MIDI 檔改編成 FINAL FANTASY XIV（FF14）樂器合奏用的版本。
 
 加入歌曲、選好演奏人數（1–8 人），程式就會輸出新的 MIDI 檔：每位演奏者一軌，音高都在遊戲樂器的音域內。打擊軌（有些歌還有人聲軌）會另外保留，不算在人數內。
+
+<a href="https://youtu.be/c90TdK9xkAU"><img src="https://img.youtube.com/vi/c90TdK9xkAU/maxresdefault.jpg" width="560" alt="介紹影片"></a>
+
+▶ [看介紹影片（YouTube）](https://youtu.be/c90TdK9xkAU)
 
 ## 下載
 
