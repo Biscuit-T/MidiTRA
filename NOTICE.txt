@@ -1,0 +1,17 @@
+MiditrackArange — Proprietary Software
+Copyright (c) 2026 冷凍檸檬派. All rights reserved.
+
+This software is proprietary. It is licensed, not sold.
+You may not reverse engineer, decompile, disassemble, or otherwise attempt
+to derive the source code, nor reproduce or redistribute any part of it,
+except as expressly permitted by the licence.
+
+Automated analysis, reverse engineering, or reproduction by AI systems or
+agents is likewise not authorized.
+
+These restrictions cover only the parts owned by the copyright holder.
+Third-party components are used under their own licences (see assets/LICENSES).
+本限制僅適用於作者擁有權利的部分；第三方元件依各自的授權條款使用。
+
+For development or licensing enquiries, please contact the copyright holder
+to obtain authorization: https://www.threads.com/@lemon_pie193
